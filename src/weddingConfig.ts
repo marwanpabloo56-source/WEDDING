@@ -25,7 +25,7 @@ export interface WeddingInstantConfig {
  */
 export const weddingConfig: WeddingInstantConfig = {
   coupleNames: 'يوسف وساره',
-  couplePhotoPath: '/assets/aistudio/f9471b94-4e45-47dc-9056-c89fa5360cd8_34f5315e.jpg',
+  couplePhotoPath: './assets/aistudio/f9471b94-4e45-47dc-9056-c89fa5360cd8_34f5315e.jpg',
   couplePhotoAlt: 'صورة يوسف وساره',
   weddingDayLabel: 'الجمعة',
   weddingDateDisplay: '١٨ ديسمبر ٢٠٢٦',
