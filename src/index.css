@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-signature: "Aref Ruqaa", serif;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #4b0e1a;
+    color: #fcf9f2;
+  }
+}
+
+.font-signature {
+  font-family: var(--font-signature);
+}
+
+/* Matte cream plastic subtle grain for instant camera body */
+.camera-matte {
+  background-color: #f3ead4;
+  background-image:
+    radial-gradient(rgba(75, 14, 26, 0.03) 1px, transparent 0),
+    radial-gradient(rgba(255, 255, 255, 0.35) 1px, transparent 0);
+  background-size: 16px 16px;
+  background-position: 0 0, 8px 8px;
+}
+
+/* Warm Polaroid paper surface */
+.polaroid-paper {
+  background-color: #fcf9f2;
+  background-image: radial-gradient(rgba(75, 14, 26, 0.025) 1px, transparent 0);
+  background-size: 18px 18px;
+}
+
+/* 3D Flip helpers */
+.flip-perspective {
+  perspective: 1400px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}

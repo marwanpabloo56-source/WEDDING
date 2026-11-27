@@ -1,0 +1,6 @@
+{
+  "name": "دعوة فرح يوسف وساره",
+  "description": "دعوة فرح تفاعلية ليوسف وساره بفكرة الكاميرا الفورية، تبدأ بلقطة وتظهر الصورة الفورية برسالة وتفاصيل الفرح.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
